@@ -3,7 +3,7 @@
 # NextLNMP 一键安装引导脚本 v2.0.1
 # 用法：bash <(curl -sL "https://cnb.cool/NextLNMP/NextLNMP/-/git/raw/main/install.sh?download=true")
 # 项目：https://github.com/NextLNMP/nextlnmp
-# 作者：静水流深 · 掌媒科技有限公司
+# 作者：iLang Inc. · 掌媒科技有限公司
 # 授权：GPL-3.0
 # ============================================================================
 
@@ -163,7 +163,7 @@ print_logo() {
     echo "  |  版本：v${NEXTLNMP_VER}                                 |"
     echo "  |  官网：https://cnwebmasters.com               |"
     echo "  |  QQ群：615298                                 |"
-    echo "  |  作者：静水流深 · 掌媒科技有限公司               |"
+    echo "  |  作者：iLang Inc. · 掌媒科技有限公司             |"
     echo "  +===============================================+"
     echo ""
 }

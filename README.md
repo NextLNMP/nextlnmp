@@ -853,7 +853,7 @@ NextLNMP 采用 GPL-3.0 + 商业双授权模式：
 
 - **官网：** https://nextlnmp.cn
 - **QQ群：** 615298
-- **作者：** 静水流深
+- **作者：** iLang Inc.
 - **网站：** [中国站长](https://cnwebmasters.com)
 - **问题反馈：** [GitHub Issues](https://github.com/NextLNMP/nextlnmp/issues) · [CNB](https://cnb.cool/NextLNMP/NextLNMP)
 
@@ -888,6 +888,6 @@ Copyright © 2026 掌媒科技有限公司. All rights reserved.
 
 👉 [GitHub](https://github.com/NextLNMP/nextlnmp) · [CNB](https://cnb.cool/NextLNMP/NextLNMP)
 
-Made with ❤️ by 静水流深 | 掌媒科技有限公司
+Made with ❤️ by iLang Inc. | 掌媒科技有限公司
 
 </div>

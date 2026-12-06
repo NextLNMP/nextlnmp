@@ -304,7 +304,7 @@ Print_Sucess_Info()
     Echo_Green "+==============================================================+"
     Echo_Green "|                                                              |"
     Echo_Green "$(_pad "  NextLNMP v${NEXTLNMP_Ver} 安装成功！耗时 ${COST_MIN} 分钟")"
-    Echo_Green "$(_pad "  系统：${DISTRO} Linux · 作者：静水流深")"
+    Echo_Green "$(_pad "  系统：${DISTRO} Linux · 作者：iLang Inc.")"
     Echo_Green "$(_pad "  中国站长论坛：https://cnwebmasters.com")"
     Echo_Green "|                                                              |"
     Echo_Green "+==============================================================+"
